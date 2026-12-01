@@ -1,5 +1,5 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join } from 'node:path';
 
 // Your Fridge's Worst Advice — one line, at most 280 characters.
 const ENTRY =
